@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import streamlit as st
 from resume_parser import extract_text_from_pdf
 from skills import extract_skills

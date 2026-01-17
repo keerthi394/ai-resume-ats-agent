@@ -7,3 +7,5 @@ __pycache__/
 
 # OS files
 .DS_Store
+config.bat
+node_modules
